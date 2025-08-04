@@ -1,0 +1,78 @@
+body {
+      font-family: 'Segoe UI', sans-serif;
+      line-height: 1.6;
+      margin: 0;
+      background-color: #f4f4f4;
+    }
+
+    header {
+      background: #991e74;
+      color: rgb(255, 255, 255);
+      padding: 20px 0;
+      text-align: center;
+    }
+
+    header h1 {
+      margin: 0;
+      font-size: 2.5rem;
+    }
+
+    footer {
+      background: #991e74;
+      color: white;
+      text-align: center;
+      padding: 15px 0;
+      margin-top: 40px;
+    }
+
+    .blog-container {
+      max-width: 900px;
+      margin: 40px auto;
+      padding: 0 20px;
+    }
+
+    article {
+      background: #feb3f4;;
+      padding: 20px;
+      margin-bottom: 30px;
+      border-radius: 8px;
+      box-shadow: 0 2px 6px #020202;
+    }
+
+    .meta {
+      font-size: 0.9rem;
+      color: #fefefe;
+      margin-bottom: 10px;
+    }
+
+    input[type="checkbox"] {
+      display: none;
+    }
+
+    .full-content {
+      display: none;
+    }
+
+    input[type="checkbox"]:checked ~ .full-content {
+      display: block;
+      margin-top: 10px;
+    }
+
+    label.read-more {
+      display: inline-block;
+      margin-top: 10px;
+      color: #007BFF;
+      cursor: pointer;
+    }
+
+    input[type="checkbox"]:checked ~ label.read-more {
+      display: none;
+    }
+
+    h2 {
+      color: #333;
+    }
+
+    p {
+      color: #000000;
+    }
